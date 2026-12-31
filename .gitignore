@@ -1,0 +1,25 @@
+@"
+# Android
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+
+# Java
+target/
+*.class
+
+# IntelliJ
+out/
+
+# Environment
+.env
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
+"@ | Set-Content .gitignore -Encoding UTF8
